@@ -14,8 +14,8 @@ emotional trigger detection in dialogues.
 - **BiLSTM + FFN** for trigger detection
 
 ## Files
-- `nlp_project.ipynb` — Full training and evaluation code
-- `NLP_Project_report.pdf` — Project report
+- `notebooks/ediref_multitask_bert.ipynb` — Full training and evaluation code
+- `docs/report.pdf` — Project report
 
 ## Results
 Best model (BERT frozen + FFN + LSTM + FFN):

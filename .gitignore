@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data
+data/
+*.json
+*.jsonl
+
+# Model weights
+*.pt
+*.bin
+*.ckpt
+
+# Hugging Face cache
+.cache/
+
+# Environment
+.venv/
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
