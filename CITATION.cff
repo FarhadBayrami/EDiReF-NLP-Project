@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite it as below."
+authors:
+  - family-names: Bayrami
+    given-names: Farhad
+    email: farhad.bayrami@studio.unibo.it
+    affiliation: University of Bologna
+  - family-names: Molla
+    given-names: Mahmut Kaan
+    affiliation: University of Bologna
+title: "EDiReF: BERT-Based Multi-Task Learning for Emotion Discovery and Reasoning its Flip in Conversation"
+version: 1.0.0
+date-released: 2025-01-01
+url: "https://github.com/FarhadBayrami/EDiReF-BERT-Multitask-NLP"
+license: MIT
+keywords:
+  - NLP
+  - BERT
+  - multi-task learning
+  - emotion recognition
+  - trigger detection
+  - SemEval 2024
+  - dialogue
+  - transformers
